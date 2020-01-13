@@ -8,3 +8,5 @@ Flutter utiliza Dart, un lenguaje de programación también creado por Google y 
 
 A diferencia del desarrollo híbrido de aplicaciones móviles basado en un WebView para mostrar código HTML, o el desarrollo bridge que utiliza renderers intermedios de código nativo para la generación de apps, Flutter compila directamente hacia el código final que interactúa con el procesador, saltándose los pasos intermedios, por lo que las aplicaciones resultantes tienen una mejor performance y mayor rendimiento. Flutter usa sus propios Widgets y engine de renderizado llamado Skia Canvas desarrollado en C++.
 
+![Flutter](https://github.com/Danielherresan/FlutterBasico/blob/master/FlutterVsCrossPlatform.png?raw=true)
+
